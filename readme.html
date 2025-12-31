@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReadMe - GamePlan Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ReadMe - GamePlan Sports Event Registration</h1>
+    <p><strong>Author:</strong> Bryce Beeskow</p>
+    <p><strong>Website:</strong> 
+      <a href="https://beeskow.csp-server-class.org/GamePlan/ "target="_blank">
+        https://beeskow.csp-server-class.org/GamePlan/
+      </a>
+    </p>
+  </header>
+
+  <section>
+    <h2>Project Overview</h2>
+    <p>
+      GamePlan is a web based platform that enables players and coaches to register
+      for local and regional sports tournaments. The goal is to simplify event
+      sign ups and help organizers maintain participant records efficiently using PHP
+      and MySQL.
+    </p>
+
+    <h3>The 5 W’s</h3>
+    <ul>
+      <li><strong>Who:</strong> Coaches, players, and sports enthusiasts registering for tournaments.</li>
+      <li><strong>What:</strong> A dynamic PHP/MySQL website for managing event registrations.</li>
+      <li><strong>When:</strong> Accessible year round for ongoing sports events.</li>
+      <li><strong>Where:</strong> Hosted online for global access.</li>
+      <li><strong>Why:</strong> To streamline the event registration process and reduce manual paperwork.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Visual Design</h2>
+    <p>Below are the wireframe and database diagrams used for GamePlan:</p>
+    <a href= "graphics/layout.png" target="_blank">
+      <img src="graphics/layout.png" alt="Layout Wireframe" width="200">
+    </a>
+    <a href="graphics/database.png" target="_blank">
+      <img src="graphics/database.png" alt="Database Diagram" width="200">
+    </a>
+  </section>
+
+  <section>
+  <h2>Week 5 — Stored Procedures & Security</h2>
+  <p><strong>Author:</strong> Bryce Beeskow — 12/1/2025</p>
+
+  <h3>Stored Procedures</h3>
+  <ul>
+    <li><strong>spAddRegistration</strong> — Inserts a registration record (playerID, eventID, registrationDate, paid, role, needUniform, allowPhoto, colorPref).</li>
+    <li><strong>spGetRegistrations</strong> — Returns full registration list joined with Players and Events.</li>
+    <li><strong>spGetRegistrationsByPlayer</strong> — Returns registrations filtered by player name (LIKE).</li>
+  </ul>
+
+  <h3>Security Techniques Demonstrated</h3>
+  <ul>
+    <li>All SQL calls use <strong>prepared statements</strong> or stored procedures called via prepared statements.</li>
+    <li>Example use of <code>mysqli_real_escape_string()</code> to sanitize a GET parameter before using it in a LIKE pattern.</li>
+    <li>Output encoding is done with <code>htmlentities()</code> (see the <code>safe()</code> function used across PHP pages).</li>
+    <li>Example of <code>urlencode()</code> (building player links) and <code>urldecode()</code> (reading the GET parameter) demonstrated on <code>showProcedureDemo.php</code>.</li>
+  </ul>
+
+  <h3>Demo & Screenshots</h3>
+  <p>Visit <a href="showProcedure.php">showProcedure.php</a> to run the stored procedure. Include here a screenshot of the stored procedure open in phpMyAdmin (edit screen) — filename: <code>graphics/sp_screenshot.png</code>.</p>
+</section>
+
+  <footer>
+    <p>&copy; 2025 Bryce Beeskow | CSC235 Term Project</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GamePlan - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to GamePlan</h1>
+    <p>Sports Event Registration Made Simple</p>
+  </header>
+
+  <nav>
+  <a href="index.html">Home</a> |
+  <a href="readMe.html" target="_blank">Project ReadMe</a> |
+  <a href="register.php" target="_blank">Register</a> |
+  <a href="showRegistrations.php" target="_blank">View Registrations</a> |
+  <a href="createStoredProcedures.php">Create Stored Procedures</a> |
+  <a href="showProcedure.php">Show Procedures</a> |
+  <a href="processRegistration.php">Process Registration</a> |
+  <a href="showJSONData.php">Show JSON Data</a> 
+</nav>
+
+<h3>Quick Links</h3>
+<ul>
+  <li><a href="register.php" target="_blank">Register a Player</a></li>
+  <li><a href="showRegistrations.php" target="_blank">View Registrations</a></li>
+  <li><a href="showJSONData.php">Show JSON Data</a></li>
+</ul>
+  <main>
+    <h2>Project Diagrams</h2>
+    <a href="graphics/layout.png" target="_blank">
+      <img src="graphics/layout.png" alt="Layout Diagram" width="200">
+    </a>
+    <a href="graphics/database.png" target="_blank">
+      <img src="graphics/database.png" alt="Database Diagram" width="200">
+    </a>
+  </main>
+<p>GamePlan makes registering for sports events fast and easy. Coaches and players can view and sign up for tournaments online.</p>
+
+<h2 style="text-align: center; display: inline-block; padding: 4px 12px; background: #eee; border-radius: 6px; margin-top: 40px;">
+    Week 5 – Stored Procedures
+</h2>
+
+<p style="text-align: center;">
+    GamePlan now uses MySQL stored procedures to improve security and reduce SQL injection risk.
+</p>
+
+<ul style="list-style: none; padding: 0; line-height: 1.6; text-align: center;">
+    <li><strong>spAddRegistration</strong> – Inserts a new registration using parameters.</li>
+    <li><strong>spGetRegistrations</strong> – Returns a full list of registrations.</li>
+    <li><strong>spGetRegistrationsByPlayer</strong> – Returns registrations filtered by player name.</li>
+</ul>
+
+<p style="text-align: center;">
+    You can view these in action on the <a href="showProcedure.php">Stored Procedure </a> page.
+</p>
+
+  <footer>
+    <p>&copy; 2025 Bryce Beeskow | CSC235 Term Project</p>
+  </footer>
+</body>
+</html>
